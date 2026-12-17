@@ -821,6 +821,26 @@ footer a { color: inherit; }
 .vs4-yes li::before { content: "✓"; flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--bg); color: var(--accent); font-size: .75rem; font-weight: 700; }
 @media (max-width: 720px) { .vs4-table { grid-template-columns: 1fr; } }
 
+/* Serviços com nome: Movimento Real / Movimento Social */
+.svc3-kind, .pf-svc-kind, .ov-kind { display: block; font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.svc3-kind { margin-bottom: 6px; }
+.ov-kind { margin-top: 2px; color: var(--muted); }
+.svc3-jump small { font-size: .8rem; color: var(--muted); }
+.svc3-jump a:hover small { color: var(--blush); }
+.pf-svc { display: grid; gap: 8px; margin-bottom: 28px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+.pf-svc .pf-cat-title { border: 0; padding: 0; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.02; }
+.pf-svc p { margin: 0; color: var(--muted); max-width: 60ch; }
+.pf-cat + .pf-cat { margin-top: clamp(56px, 8vw, 96px); }
+.ba-no li::before { background: #C9A48A; }
+.ba-yes { background: var(--blush); border-radius: 18px; padding: 18px 20px; }
+.ba-yes li { color: var(--ink); }
+.pf-result { margin-top: 22px; background: var(--accent); color: var(--bg); border-radius: 22px; padding: clamp(20px, 3vw, 30px); display: grid; gap: 14px; }
+.pf-result-t { font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blush); }
+.pf-result-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
+.pf-result-row div { display: grid; gap: 2px; }
+.pf-result-row span { font-size: .8rem; color: color-mix(in srgb, var(--bg) 70%, transparent); }
+.pf-result-row strong { font-size: clamp(1.6rem, 3.4vw, 2.4rem); line-height: 1.1; color: var(--bg); }
+.pf-result-row small { font-size: .85rem; color: color-mix(in srgb, var(--bg) 80%, transparent); }
 /* Quem está por trás */
 .who-grid { display: grid; grid-template-columns: .8fr 1.1fr .8fr; gap: clamp(24px, 4vw, 56px); align-items: center; }
 .who-photo { margin: 0; position: relative; }
@@ -1011,69 +1031,26 @@ footer a { color: inherit; }
         <p>Carrega no play para ver cada vídeo.</p>
       </div>
       <nav class="pf-tabs" aria-label="Categorias do portfólio">
-        <a href="#pf-captacao">Estratégia e gestão</a>
-        <a href="#pf-eventos">Eventos</a>
+        <a href="#pf-captacao">Movimento Real</a>
+        <a href="#pf-gestao">Movimento Social</a>
+        <a href="#pf-eventos">Cobertura de eventos</a>
         <a href="#pf-ugc">UGC</a>
       </nav>
 
       <div class="pf-cat" id="pf-captacao">
-        <h3 class="pf-cat-title">Estratégia, captação e gestão de redes</h3>
+        <div class="pf-svc">
+          <span class="pf-svc-kind">Captação de conteúdo · só vídeo</span>
+          <h3 class="pf-cat-title">Movimento Real</h3>
+          <p>Estratégia e captação: penso o conteúdo, gravo e edito. Tu publicas quando te fizer mais sentido.</p>
+          <a class="more-link" href="servicos.html#svc-captacao">Ver como funciona <span aria-hidden="true">→</span></a>
+        </div>
 
         <div class="pf-project" id="pf-bomcuidar">
-          <div class="pf-project-head"><h4>Bom Cuidar</h4><p><strong>Estratégia e captação de conteúdo.</strong> Serviço de apoio ao domicílio que não tinha presença nas redes sociais. Planeei todos os conteúdos e o público-alvo antes de gravar.</p></div>
+          <div class="pf-project-head"><h4>Bom Cuidar</h4><p><strong>Estratégia, captação e design.</strong> Serviço de apoio ao domicílio que estava nas redes sem estratégia. Defini o público e os conteúdos antes de gravar, captei os vídeos com a equipa e criei a nova linha gráfica.</p></div>
           <div class="pf-grid">
             <figure class="pf-item"><div class="pf-media"><video src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/6f0f6eb2337675e6bd1c428531b93d88.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/5c3919a25dab5681f3b675a154a6b6e6.jpg" controls playsinline preload="none"></video></div></figure>
             <figure class="pf-item"><div class="pf-media"><video src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/5bce882d8ec52401eaa60713ca9a23ac.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/f4f39147e15b6db9336ffceda9bbdb09.jpg" controls playsinline preload="none"></video></div></figure>
             <figure class="pf-item"><div class="pf-media"><video src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/2d813bd6bf1738ec2106638de0f15ac0.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/095ec3629f04b64a31ed9a26efec4916.jpg" controls playsinline preload="none"></video></div></figure>
-          </div>
-          <article class="case case-bc" id="bomcuidar">
-          <div class="ba">
-            <figure class="ba-shot">
-              <span class="ba-label">Antes</span>
-              <img src="img/bomcuidar-antes.jpg" alt="Perfil de Instagram da Bom Cuidar antes do trabalho: 22 publicações e 171 seguidores">
-            </figure>
-            <figure class="ba-shot">
-              <span class="ba-label ba-after">Depois</span>
-              <img src="img/bomcuidar-depois.jpg" alt="Perfil de Instagram da Bom Cuidar depois do trabalho: 30 publicações e 212 seguidores">
-            </figure>
-          </div>
-
-          <div class="case-copy">
-            <div class="ba-stats">
-              <div><span>Seguidores</span><strong>171 → 212</strong><small>+41 (+24%)</small></div>
-              <div><span>Publicações</span><strong>22 → 30</strong><small>+8 novas</small></div>
-            </div>
-
-            <div class="ba-block">
-              <h3>Análise do perfil antes</h3>
-              <ul>
-                <li>Feed sem uma linha gráfica definida, com estilos e cores diferentes de publicação para publicação.</li>
-                <li>Sem destaques organizados nos stories.</li>
-                <li>Link da bio para o Facebook, em vez de reunir os contactos num só sítio.</li>
-                <li>Pouco vídeo com a equipa a dar a cara pelo serviço.</li>
-              </ul>
-            </div>
-
-            <div class="ba-block">
-              <h3>O que fiz</h3>
-              <ul>
-                <li><strong>Nova linha gráfica</strong> com as cores da marca e modelos consistentes para as publicações.</li>
-                <li><strong>Captação e estruturação de vídeos</strong> com a equipa, para apresentar o serviço de forma próxima.</li>
-                <li><strong>Destaques organizados</strong>: Atividades, Serviços, Feedbacks, Equipa e Localização.</li>
-                <li><strong>Bio e link revistos</strong>, com todos os contactos num só link.</li>
-              </ul>
-            </div>
-
-            <blockquote>Com a minha ajuda na captação e estruturação do conteúdo, conseguimos transformar essas ideias em vídeos claros, autênticos e alinhados com a mensagem que queria transmitir.</blockquote>
-          </div>
-        </article>
-        </div>
-
-        <div class="pf-project" id="pf-otica">
-          <div class="pf-project-head"><h4>Ótica Moreira</h4><p><strong>Gestão de redes sociais.</strong> Vídeos com a equipa da ótica à frente da câmara, com dicas e curiosidades que aproximam a loja de quem a segue.</p></div>
-          <div class="pf-grid">
-            <figure class="pf-item"><div class="pf-media"><video src="videos/otica-1.mp4" poster="videos/otica-1.jpg" controls playsinline preload="none"></video></div></figure>
-            <figure class="pf-item"><div class="pf-media"><video src="videos/otica-2.mp4" poster="videos/otica-2.jpg" controls playsinline preload="none"></video></div></figure>
           </div>
         </div>
 
@@ -1084,11 +1061,37 @@ footer a { color: inherit; }
             <figure class="pf-item"><div class="pf-media"><video src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/1e15ce412acf00af9e0ef4b54d7973ab.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/2ec54161e0d8e8a39947f02baf41c388.jpg" controls playsinline preload="none"></video></div></figure>
             <figure class="pf-item"><div class="pf-media"><video src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/a9617e898e5aa1fb0a559f2b6f722929.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/48c32edb8a314ee0c5ed1d03a650c020.jpg" controls playsinline preload="none"></video></div></figure>
           </div>
+          <div class="pf-result">
+            <span class="pf-result-t">Resultado · 3 meses de nova estratégia</span>
+            <div class="pf-result-row">
+              <div><span>Seguidores</span><strong>2680 → 2998</strong><small>+318 seguidores</small></div>
+              <div><span>Negócio</span><strong>Mais clientes</strong><small>como consequência</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pf-cat" id="pf-gestao">
+        <div class="pf-svc">
+          <span class="pf-svc-kind">Gestão de redes sociais · tudo tratado</span>
+          <h3 class="pf-cat-title">Movimento Social</h3>
+          <p>Estratégia, captação, design e publicação. Redes sempre ativas, e a ti só te cabe aprovar.</p>
+          <a class="more-link" href="servicos.html#svc-gestao">Ver como funciona <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="pf-project" id="pf-otica">
+          <div class="pf-project-head"><h4>Ótica Moreira</h4><p><strong>Gestão de redes sociais.</strong> Vídeos com a equipa da ótica à frente da câmara, com dicas, curiosidades e as novidades da loja, que aproximam a ótica de quem a segue.</p></div>
+          <div class="pf-grid">
+            <figure class="pf-item"><div class="pf-media"><video src="videos/otica-1.mp4" poster="videos/otica-1.jpg" controls playsinline preload="none"></video></div></figure>
+            <figure class="pf-item"><div class="pf-media"><video src="videos/otica-2.mp4" poster="videos/otica-2.jpg" controls playsinline preload="none"></video></div></figure>
+            <figure class="pf-item"><div class="pf-media"><video src="videos/otica-4.mp4" poster="videos/otica-4.jpg" controls playsinline preload="none"></video></div></figure>
+            <figure class="pf-item"><div class="pf-media"><video src="videos/otica-3.mp4" poster="videos/otica-3.jpg" controls playsinline preload="none"></video></div></figure>
+          </div>
         </div>
       </div>
 
       <div class="pf-cat" id="pf-eventos">
-        <h3 class="pf-cat-title">Cobertura de eventos</h3>
+        <div class="pf-svc"><span class="pf-svc-kind">O teu evento nas redes em tempo real</span><h3 class="pf-cat-title">Cobertura de eventos</h3></div>
         <div class="pf-project" id="pf-sara">
           <div class="pf-project-head"><h4>Sara Lazera · Formadora e Estilista de Unhas</h4><p>Cobertura de uma formação: os momentos de trabalho, os testemunhos das formandas e a energia do grupo, em vídeos prontos para as redes.</p></div>
           <div class="pf-grid">
@@ -1115,7 +1118,7 @@ footer a { color: inherit; }
       </div>
 
       <div class="pf-cat" id="pf-ugc">
-        <h3 class="pf-cat-title">UGC</h3>
+        <div class="pf-svc"><span class="pf-svc-kind">Vídeos na primeira pessoa</span><h3 class="pf-cat-title">Criação de UGC</h3></div>
         <div class="pf-project">
           <div class="ugc-intro">
             <div>
@@ -1148,11 +1151,11 @@ footer a { color: inherit; }
 
       <div class="proof" id="portfolio">
         <div class="proof-number">
-          <span class="big">+30</span>
+          <span class="big">+40</span>
           <span class="small">marcas e negócios</span>
         </div>
         <div class="proof-copy">
-          <h2>Já ajudei mais de <em>30 marcas</em> e negócios.</h2>
+          <h2>Já ajudei mais de <em>40 marcas</em> e negócios.</h2>
           <p>De marcas de beleza, casa e alimentação a negócios locais e eventos. Podes ver os projetos, vídeos e fotografias no meu portfólio.</p>
           <div><a class="btn btn-primary" href="https://joanamoreiraugc.my.canva.site/pt" target="_blank" rel="noopener">Ver o meu portfólio</a></div>
         </div>

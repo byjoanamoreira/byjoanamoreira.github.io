@@ -821,6 +821,26 @@ footer a { color: inherit; }
 .vs4-yes li::before { content: "✓"; flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--bg); color: var(--accent); font-size: .75rem; font-weight: 700; }
 @media (max-width: 720px) { .vs4-table { grid-template-columns: 1fr; } }
 
+/* Serviços com nome: Movimento Real / Movimento Social */
+.svc3-kind, .pf-svc-kind, .ov-kind { display: block; font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.svc3-kind { margin-bottom: 6px; }
+.ov-kind { margin-top: 2px; color: var(--muted); }
+.svc3-jump small { font-size: .8rem; color: var(--muted); }
+.svc3-jump a:hover small { color: var(--blush); }
+.pf-svc { display: grid; gap: 8px; margin-bottom: 28px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+.pf-svc .pf-cat-title { border: 0; padding: 0; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.02; }
+.pf-svc p { margin: 0; color: var(--muted); max-width: 60ch; }
+.pf-cat + .pf-cat { margin-top: clamp(56px, 8vw, 96px); }
+.ba-no li::before { background: #C9A48A; }
+.ba-yes { background: var(--blush); border-radius: 18px; padding: 18px 20px; }
+.ba-yes li { color: var(--ink); }
+.pf-result { margin-top: 22px; background: var(--accent); color: var(--bg); border-radius: 22px; padding: clamp(20px, 3vw, 30px); display: grid; gap: 14px; }
+.pf-result-t { font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blush); }
+.pf-result-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
+.pf-result-row div { display: grid; gap: 2px; }
+.pf-result-row span { font-size: .8rem; color: color-mix(in srgb, var(--bg) 70%, transparent); }
+.pf-result-row strong { font-size: clamp(1.6rem, 3.4vw, 2.4rem); line-height: 1.1; color: var(--bg); }
+.pf-result-row small { font-size: .85rem; color: color-mix(in srgb, var(--bg) 80%, transparent); }
 /* Quem está por trás */
 .who-grid { display: grid; grid-template-columns: .8fr 1.1fr .8fr; gap: clamp(24px, 4vw, 56px); align-items: center; }
 .who-photo { margin: 0; position: relative; }
@@ -1081,8 +1101,8 @@ footer a { color: inherit; }
         <fieldset>
           <legend><span>03</span>O que procuras?</legend>
           <div class="chips">
-            <label class="chip"><input type="checkbox" data-svc value="Captação de conteúdo"><span>Captação de conteúdo</span></label>
-            <label class="chip"><input type="checkbox" data-svc value="Gestão de redes sociais"><span>Gestão de redes sociais</span></label>
+            <label class="chip"><input type="checkbox" data-svc value="Movimento Real (captação de conteúdo)"><span>Movimento Real · captação</span></label>
+            <label class="chip"><input type="checkbox" data-svc value="Movimento Social (gestão de redes sociais)"><span>Movimento Social · gestão de redes</span></label>
             <label class="chip"><input type="checkbox" data-svc value="Cobertura de eventos"><span>Cobertura de eventos</span></label>
             <label class="chip"><input type="checkbox" data-svc value="Criação de UGC"><span>Criação de UGC</span></label>
             <label class="chip"><input type="checkbox" data-svc value="Ainda não sei"><span>Ainda não sei</span></label>

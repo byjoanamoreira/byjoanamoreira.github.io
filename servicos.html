@@ -821,6 +821,26 @@ footer a { color: inherit; }
 .vs4-yes li::before { content: "✓"; flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--bg); color: var(--accent); font-size: .75rem; font-weight: 700; }
 @media (max-width: 720px) { .vs4-table { grid-template-columns: 1fr; } }
 
+/* Serviços com nome: Movimento Real / Movimento Social */
+.svc3-kind, .pf-svc-kind, .ov-kind { display: block; font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.svc3-kind { margin-bottom: 6px; }
+.ov-kind { margin-top: 2px; color: var(--muted); }
+.svc3-jump small { font-size: .8rem; color: var(--muted); }
+.svc3-jump a:hover small { color: var(--blush); }
+.pf-svc { display: grid; gap: 8px; margin-bottom: 28px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+.pf-svc .pf-cat-title { border: 0; padding: 0; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.02; }
+.pf-svc p { margin: 0; color: var(--muted); max-width: 60ch; }
+.pf-cat + .pf-cat { margin-top: clamp(56px, 8vw, 96px); }
+.ba-no li::before { background: #C9A48A; }
+.ba-yes { background: var(--blush); border-radius: 18px; padding: 18px 20px; }
+.ba-yes li { color: var(--ink); }
+.pf-result { margin-top: 22px; background: var(--accent); color: var(--bg); border-radius: 22px; padding: clamp(20px, 3vw, 30px); display: grid; gap: 14px; }
+.pf-result-t { font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blush); }
+.pf-result-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
+.pf-result-row div { display: grid; gap: 2px; }
+.pf-result-row span { font-size: .8rem; color: color-mix(in srgb, var(--bg) 70%, transparent); }
+.pf-result-row strong { font-size: clamp(1.6rem, 3.4vw, 2.4rem); line-height: 1.1; color: var(--bg); }
+.pf-result-row small { font-size: .85rem; color: color-mix(in srgb, var(--bg) 80%, transparent); }
 /* Quem está por trás */
 .who-grid { display: grid; grid-template-columns: .8fr 1.1fr .8fr; gap: clamp(24px, 4vw, 56px); align-items: center; }
 .who-photo { margin: 0; position: relative; }
@@ -1008,11 +1028,11 @@ footer a { color: inherit; }
       <div class="head rv">
         <span class="eyebrow">Serviços</span>
         <h2>Quatro serviços. <em>Um só objetivo.</em></h2>
-        <p>Pôr a tua marca a comunicar nas redes com conteúdo que soa a ti. Há quem precise só da captação e há quem queira entregar-me as redes por inteiro. Escolhe o que faz sentido para ti.</p>
+        <p>Pôr a tua marca a comunicar nas redes com conteúdo que soa a ti. O <strong>Movimento Real</strong> é para quem quer os vídeos prontos. O <strong>Movimento Social</strong> é para quem me quer entregar as redes por inteiro. Escolhe o que faz sentido para ti.</p>
       </div>
       <nav class="svc3-jump rv d1" aria-label="Ir para um serviço">
-        <a href="#svc-captacao"><b>Captação de conteúdo</b></a>
-        <a href="#svc-gestao"><b>Gestão de redes sociais</b></a>
+        <a href="#svc-captacao"><b>Movimento Real</b><small>Captação de conteúdo</small></a>
+        <a href="#svc-gestao"><b>Movimento Social</b><small>Gestão de redes sociais</small></a>
         <a href="#svc-eventos"><b>Cobertura de eventos</b></a>
         <a href="#svc-ugc"><b>Criação de UGC</b></a>
       </nav>
@@ -1025,76 +1045,78 @@ footer a { color: inherit; }
       <article class="svc3 rv" id="svc-captacao">
         <figure class="svc3-media"><img src="img/captacao-cliente.jpg" alt="Joana Moreira a gravar uma cliente com o telemóvel" loading="lazy"></figure>
         <div class="svc3-body">
-          <h3 class="svc3-name">Captação de conteúdo</h3>
-          <p class="svc3-tag">Conteúdo pensado, gravado e editado para a tua marca. Tu só publicas.</p>
-          <div class="svc3-tabs" role="tablist" aria-label="Captação de conteúdo">
-            <button type="button" role="tab" aria-selected="true">Para quem</button>
-            <button type="button" role="tab" aria-selected="false">O que recebes</button>
-            <button type="button" role="tab" aria-selected="false">Como decorre</button>
+          <span class="svc3-kind">Captação de conteúdo · só vídeo</span>
+          <h3 class="svc3-name">Movimento Real</h3>
+          <p class="svc3-tag">O conteúdo fica gravado e editado, e tu publicas quando te fizer mais sentido.</p>
+          <div class="svc3-tabs" role="tablist" aria-label="Movimento Real">
+            <button type="button" role="tab" aria-selected="true">Como decorre</button>
+            <button type="button" role="tab" aria-selected="false">O que ganhas</button>
+            <button type="button" role="tab" aria-selected="false">Para quem</button>
           </div>
           <div class="svc3-panel" role="tabpanel">
+            <ol class="flow">
+              <li><b>Reunião de planeamento</b>Objetivos, público e o que queres mostrar.</li>
+              <li><b>Plano e guiões</b>Segue para aprovação. Nada se grava sem o teu ok.</li>
+              <li><b>Uma tarde de gravação</b>Todo o conteúdo do mês no teu espaço, até 3h.</li>
+              <li><b>Edição dos vídeos</b>Cortes, ritmo, música e texto no ecrã.</li>
+              <li><b>Entrega pronta a publicar</b>Numa pasta partilhada, para publicares quando quiseres.</li>
+            </ol>
+          </div>
+          <div class="svc3-panel" role="tabpanel" hidden>
+            <ul class="gets">
+              <li>Vídeos prontos sem pensar, gravar nem editar.</li>
+              <li>Liberdade total para escolher quando e onde publicas.</li>
+              <li>À vontade em frente à câmara, mesmo sem experiência.</li>
+            </ul>
+          </div>
+          <div class="svc3-panel" role="tabpanel" hidden>
             <ul class="pains">
               <li>Sabes que tens de estar nas redes, mas não tens tempo para gravar.</li>
               <li>Tens ideias soltas, mas não sabes como as transformar em conteúdo.</li>
               <li>Já tens quem publique por ti, mas falta conteúdo com qualidade.</li>
             </ul>
           </div>
-          <div class="svc3-panel" role="tabpanel" hidden>
-            <ul class="gets">
-              <li>Reunião para conhecer o teu negócio e o teu público</li>
-              <li>Planeamento dos conteúdos, enviado para aprovação</li>
-              <li>Captação de tudo numa só tarde</li>
-              <li>Edição completa e conteúdos prontos a publicar</li>
-            </ul>
-          </div>
-          <div class="svc3-panel" role="tabpanel" hidden>
-            <ol class="flow">
-              <li><b>Conhecer</b>Conversamos sobre o teu negócio, o teu público e o que queres comunicar.</li>
-              <li><b>Planear</b>Preparo as ideias e o plano de conteúdos para aprovares antes de gravar.</li>
-              <li><b>Gravar</b>Como está tudo planeado, gravamos tudo numa só tarde.</li>
-              <li><b>Entregar</b>Edito tudo e entrego-te os conteúdos prontos a publicar.</li>
-            </ol>
-          </div>
-          <a class="btn btn-primary" href="#diagnostico" data-pick="Captação de conteúdo">Pedir diagnóstico gratuito</a>
+          <a class="btn btn-primary" href="#diagnostico" data-pick="Movimento Real (captação de conteúdo)">Pedir diagnóstico gratuito</a>
         </div>
       </article>
 
       <article class="svc3 svc3-flip rv" id="svc-gestao">
         <figure class="svc3-media"><img src="img/gestao.jpg" alt="Telemóvel com o feed de Instagram no bolso da Joana Moreira" loading="lazy"></figure>
         <div class="svc3-body">
-          <h3 class="svc3-name">Gestão estratégica de redes sociais</h3>
-          <p class="svc3-tag">Estratégia, conteúdo e publicação num só sítio. Tu aprovas, eu trato do resto.</p>
-          <span class="svc3-incl">Inclui a captação de conteúdo</span>
-          <div class="svc3-tabs" role="tablist" aria-label="Gestão estratégica de redes sociais">
-            <button type="button" role="tab" aria-selected="true">Para quem</button>
-            <button type="button" role="tab" aria-selected="false">O que recebes</button>
-            <button type="button" role="tab" aria-selected="false">Como decorre</button>
+          <span class="svc3-kind">Gestão de redes sociais · tudo tratado</span>
+          <h3 class="svc3-name">Movimento Social</h3>
+          <p class="svc3-tag">Redes sempre ativas, sem te preocupares com nada. A ti só te cabe aprovar.</p>
+          <div class="svc3-tabs" role="tablist" aria-label="Movimento Social">
+            <button type="button" role="tab" aria-selected="true">Como decorre</button>
+            <button type="button" role="tab" aria-selected="false">O que ganhas</button>
+            <button type="button" role="tab" aria-selected="false">Para quem</button>
           </div>
           <div class="svc3-panel" role="tabpanel">
+            <ol class="flow">
+              <li><b>Reunião de planeamento</b>Objetivos, público-alvo e ideias. Se não as tiveres, trato eu.</li>
+              <li><b>Planeamento mensal</b>O calendário do mês, com guiões e legendas.</li>
+              <li><b>Aprovação na plataforma</b>Aprovas cada conteúdo ou pedes alterações.</li>
+              <li><b>Uma tarde de gravação</b>Todo o conteúdo do mês captado numa só tarde.</li>
+              <li><b>Edição e design</b>Vídeos editados e carrosséis desenhados.</li>
+              <li><b>Agendamento e publicação</b>Publico nos dias e horas certos.</li>
+              <li><b>Relatório trimestral</b>O que funcionou e o que vamos afinar.</li>
+            </ol>
+          </div>
+          <div class="svc3-panel" role="tabpanel" hidden>
+            <ul class="gets">
+              <li>Deixas de pensar em ideias e conteúdos.</li>
+              <li>Ganhas uma estratégia alinhada com os teus objetivos.</li>
+              <li>Ganhas a confiança do próximo cliente.</li>
+            </ul>
+          </div>
+          <div class="svc3-panel" role="tabpanel" hidden>
             <ul class="pains">
               <li>Publicas sem saber para que serve cada publicação.</li>
               <li>Não tens tempo para pensar, criar, publicar e responder.</li>
               <li>Tens seguidores, mas pouca interação e poucos contactos.</li>
             </ul>
           </div>
-          <div class="svc3-panel" role="tabpanel" hidden>
-            <ul class="gets">
-              <li>Análise do perfil e estratégia de comunicação</li>
-              <li>Planeamento mensal dos conteúdos</li>
-              <li>Captação e edição de conteúdo</li>
-              <li>Textos, linha gráfica e destaques organizados</li>
-              <li>Publicação e acompanhamento do perfil</li>
-            </ul>
-          </div>
-          <div class="svc3-panel" role="tabpanel" hidden>
-            <ol class="flow">
-              <li><b>Analisar</b>Começamos pelo diagnóstico do teu perfil e definimos a estratégia.</li>
-              <li><b>Planear</b>Todos os meses envio-te o plano de conteúdos para aprovação.</li>
-              <li><b>Criar</b>Gravo, edito e preparo cada publicação.</li>
-              <li><b>Publicar</b>Publico e acompanho o perfil, ajustando o que for preciso.</li>
-            </ol>
-          </div>
-          <a class="btn btn-primary" href="#diagnostico" data-pick="Gestão de redes sociais">Pedir diagnóstico gratuito</a>
+          <a class="btn btn-primary" href="#diagnostico" data-pick="Movimento Social (gestão de redes sociais)">Pedir diagnóstico gratuito</a>
         </div>
       </article>
 
@@ -1222,8 +1244,8 @@ footer a { color: inherit; }
         <fieldset>
           <legend><span>03</span>O que procuras?</legend>
           <div class="chips">
-            <label class="chip"><input type="checkbox" data-svc value="Captação de conteúdo"><span>Captação de conteúdo</span></label>
-            <label class="chip"><input type="checkbox" data-svc value="Gestão de redes sociais"><span>Gestão de redes sociais</span></label>
+            <label class="chip"><input type="checkbox" data-svc value="Movimento Real (captação de conteúdo)"><span>Movimento Real · captação</span></label>
+            <label class="chip"><input type="checkbox" data-svc value="Movimento Social (gestão de redes sociais)"><span>Movimento Social · gestão de redes</span></label>
             <label class="chip"><input type="checkbox" data-svc value="Cobertura de eventos"><span>Cobertura de eventos</span></label>
             <label class="chip"><input type="checkbox" data-svc value="Criação de UGC"><span>Criação de UGC</span></label>
             <label class="chip"><input type="checkbox" data-svc value="Ainda não sei"><span>Ainda não sei</span></label>

@@ -821,6 +821,26 @@ footer a { color: inherit; }
 .vs4-yes li::before { content: "✓"; flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--bg); color: var(--accent); font-size: .75rem; font-weight: 700; }
 @media (max-width: 720px) { .vs4-table { grid-template-columns: 1fr; } }
 
+/* Serviços com nome: Movimento Real / Movimento Social */
+.svc3-kind, .pf-svc-kind, .ov-kind { display: block; font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.svc3-kind { margin-bottom: 6px; }
+.ov-kind { margin-top: 2px; color: var(--muted); }
+.svc3-jump small { font-size: .8rem; color: var(--muted); }
+.svc3-jump a:hover small { color: var(--blush); }
+.pf-svc { display: grid; gap: 8px; margin-bottom: 28px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+.pf-svc .pf-cat-title { border: 0; padding: 0; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.02; }
+.pf-svc p { margin: 0; color: var(--muted); max-width: 60ch; }
+.pf-cat + .pf-cat { margin-top: clamp(56px, 8vw, 96px); }
+.ba-no li::before { background: #C9A48A; }
+.ba-yes { background: var(--blush); border-radius: 18px; padding: 18px 20px; }
+.ba-yes li { color: var(--ink); }
+.pf-result { margin-top: 22px; background: var(--accent); color: var(--bg); border-radius: 22px; padding: clamp(20px, 3vw, 30px); display: grid; gap: 14px; }
+.pf-result-t { font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blush); }
+.pf-result-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
+.pf-result-row div { display: grid; gap: 2px; }
+.pf-result-row span { font-size: .8rem; color: color-mix(in srgb, var(--bg) 70%, transparent); }
+.pf-result-row strong { font-size: clamp(1.6rem, 3.4vw, 2.4rem); line-height: 1.1; color: var(--bg); }
+.pf-result-row small { font-size: .85rem; color: color-mix(in srgb, var(--bg) 80%, transparent); }
 /* Quem está por trás */
 .who-grid { display: grid; grid-template-columns: .8fr 1.1fr .8fr; gap: clamp(24px, 4vw, 56px); align-items: center; }
 .who-photo { margin: 0; position: relative; }
@@ -1049,21 +1069,21 @@ footer a { color: inherit; }
           <a class="wt" href="portfolio.html#pf-sara"><video data-src="videos/sara-8.mp4" poster="videos/sara-8.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Sara Lazera</span></a>
           <a class="wt" href="portfolio.html#pf-eberlin"><video data-src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/0cff83ed7509e7be96b93b956a2962f5.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/eb332681627ee77553a2e40c496f956a.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Eberlin</span></a>
           <a class="wt" href="portfolio.html#pf-sara"><video data-src="videos/sara-2.mp4" poster="videos/sara-2.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Sara Lazera</span></a>
-          <a class="wt" href="portfolio.html#pf-tiago"><video data-src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/39d4bb0a346acb47f52051b7f9558535.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/b901b8e93e077baa4dba06ac44c726bd.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Tiago Sousa PT</span></a>
+          <a class="wt" href="portfolio.html#pf-otica"><video data-src="videos/otica-3.mp4" poster="videos/otica-3.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Ótica Moreira</span></a>
           <a class="wt" href="portfolio.html#pf-sara"><video data-src="videos/sara-8.mp4" poster="videos/sara-8.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Sara Lazera</span></a>
           <a class="wt" href="portfolio.html#pf-eberlin"><video data-src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/0cff83ed7509e7be96b93b956a2962f5.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/eb332681627ee77553a2e40c496f956a.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Eberlin</span></a>
           <a class="wt" href="portfolio.html#pf-sara"><video data-src="videos/sara-2.mp4" poster="videos/sara-2.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Sara Lazera</span></a>
-          <a class="wt" href="portfolio.html#pf-tiago"><video data-src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/39d4bb0a346acb47f52051b7f9558535.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/b901b8e93e077baa4dba06ac44c726bd.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Tiago Sousa PT</span></a>
+          <a class="wt" href="portfolio.html#pf-otica"><video data-src="videos/otica-3.mp4" poster="videos/otica-3.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Ótica Moreira</span></a>
       </div></div>
       <div class="wall5-col c6"><div class="wall5-track">
           <a class="wt" href="portfolio.html#pf-sara"><video data-src="videos/sara-4.mp4" poster="videos/sara-4.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Sara Lazera</span></a>
           <a class="wt" href="portfolio.html#pf-bomcuidar"><video data-src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/6f0f6eb2337675e6bd1c428531b93d88.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/5c3919a25dab5681f3b675a154a6b6e6.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Bom Cuidar</span></a>
           <a class="wt" href="portfolio.html#pf-sara"><video data-src="videos/sara-7.mp4" poster="videos/sara-7.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Sara Lazera</span></a>
-          <a class="wt" href="portfolio.html#pf-otica"><video data-src="videos/otica-2.mp4" poster="videos/otica-2.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Ótica Moreira</span></a>
+          <a class="wt" href="portfolio.html#pf-otica"><video data-src="videos/otica-4.mp4" poster="videos/otica-4.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Ótica Moreira</span></a>
           <a class="wt" href="portfolio.html#pf-sara"><video data-src="videos/sara-4.mp4" poster="videos/sara-4.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Sara Lazera</span></a>
           <a class="wt" href="portfolio.html#pf-bomcuidar"><video data-src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/6f0f6eb2337675e6bd1c428531b93d88.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/5c3919a25dab5681f3b675a154a6b6e6.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Bom Cuidar</span></a>
           <a class="wt" href="portfolio.html#pf-sara"><video data-src="videos/sara-7.mp4" poster="videos/sara-7.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Sara Lazera</span></a>
-          <a class="wt" href="portfolio.html#pf-otica"><video data-src="videos/otica-2.mp4" poster="videos/otica-2.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Ótica Moreira</span></a>
+          <a class="wt" href="portfolio.html#pf-otica"><video data-src="videos/otica-4.mp4" poster="videos/otica-4.jpg" muted loop playsinline preload="none"></video><span class="wt-tag">Ótica Moreira</span></a>
       </div></div>
     </div>
     <div class="hero5-shade" aria-hidden="true"></div>
@@ -1105,23 +1125,23 @@ footer a { color: inherit; }
         </div>
         <div class="res5-filters" role="group" aria-label="Filtrar por serviço">
           <button type="button" data-f="todos" aria-pressed="true">Todos</button>
-          <button type="button" data-f="captacao" aria-pressed="false">Estratégia e captação</button>
-          <button type="button" data-f="gestao" aria-pressed="false">Gestão de redes sociais</button>
+          <button type="button" data-f="captacao" aria-pressed="false">Movimento Real</button>
+          <button type="button" data-f="gestao" aria-pressed="false">Movimento Social</button>
           <button type="button" data-f="eventos" aria-pressed="false">Cobertura de eventos</button>
         </div>
       </div>
       <div class="res5-grid">
         <a class="res5-card rv" data-cat="captacao" href="portfolio.html#pf-bomcuidar">
           <span class="res5-media"><video data-src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/6f0f6eb2337675e6bd1c428531b93d88.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/5c3919a25dab5681f3b675a154a6b6e6.jpg" muted loop playsinline preload="none"></video></span>
-          <span class="res5-tag">Estratégia e captação de conteúdo</span>
+          <span class="res5-tag">Movimento Real · estratégia e captação</span>
           <strong>Bom Cuidar</strong>
-          <span class="res5-res"><b>+24%</b> seguidores (171 → 212)</span>
+          <span class="res5-res">Estratégia, vídeos com a equipa e design</span>
         </a>
         <a class="res5-card rv d1" data-cat="captacao" href="portfolio.html#pf-tiago">
           <span class="res5-media"><video data-src="https://joanamoreiraugc.my.canva.site/pt/_assets/video/39d4bb0a346acb47f52051b7f9558535.mp4" poster="https://joanamoreiraugc.my.canva.site/pt/_assets/video/b901b8e93e077baa4dba06ac44c726bd.jpg" muted loop playsinline preload="none"></video></span>
-          <span class="res5-tag">Estratégia e captação de conteúdo</span>
+          <span class="res5-tag">Movimento Real · estratégia e captação</span>
           <strong>Tiago Sousa PT</strong>
-          <span class="res5-res">Personal trainer · gravado em iPhone</span>
+          <span class="res5-res"><b>+318</b> seguidores em 3 meses e mais clientes</span>
         </a>
         <a class="res5-card rv d2" data-cat="eventos" href="portfolio.html#pf-sara">
           <span class="res5-media"><video data-src="videos/sara-9.mp4" poster="videos/sara-9.jpg" muted loop playsinline preload="none"></video></span>
@@ -1137,12 +1157,12 @@ footer a { color: inherit; }
         </a>
         <a class="res5-card rv d2" data-cat="gestao" href="portfolio.html#pf-otica">
           <span class="res5-media"><video data-src="videos/otica-2.mp4" poster="videos/otica-2.jpg" muted loop playsinline preload="none"></video></span>
-          <span class="res5-tag">Gestão de redes sociais</span>
+          <span class="res5-tag">Movimento Social · gestão de redes</span>
           <strong>Ótica Moreira</strong>
           <span class="res5-res">A equipa à frente da câmara</span>
         </a>
         <a class="res5-card res5-more rv d3" href="portfolio.html">
-          <span>+30</span>
+          <span>+40</span>
           <strong>marcas e negócios</strong>
           <em>Ver todos os projetos →</em>
         </a>
@@ -1188,13 +1208,13 @@ footer a { color: inherit; }
       <div class="ov-grid">
         <a class="ov-card rv" href="servicos.html#svc-captacao">
           <img src="img/captacao-cliente.jpg" alt="" loading="lazy">
-          <strong>Captação de conteúdo</strong>
-          <span class="ov-line">Conteúdo pensado, gravado e editado para a tua marca.</span>
+          <strong>Movimento Real</strong><span class="ov-kind">Captação de conteúdo</span>
+          <span class="ov-line">Vídeos gravados e editados. Tu publicas quando quiseres.</span>
         </a>
         <a class="ov-card rv d1" href="servicos.html#svc-gestao">
           <img src="img/gestao.jpg" alt="" loading="lazy">
-          <strong>Gestão estratégica de redes</strong>
-          <span class="ov-line">Estratégia, conteúdo e publicação. Tu só aprovas.</span>
+          <strong>Movimento Social</strong><span class="ov-kind">Gestão de redes sociais</span>
+          <span class="ov-line">Redes sempre ativas. A ti só te cabe aprovar.</span>
         </a>
         <a class="ov-card rv d2" href="servicos.html#svc-eventos">
           <img src="img/servico-captacao.jpg" alt="" loading="lazy">
@@ -1257,8 +1277,8 @@ footer a { color: inherit; }
         <fieldset>
           <legend><span>03</span>O que procuras?</legend>
           <div class="chips">
-            <label class="chip"><input type="checkbox" data-svc value="Captação de conteúdo"><span>Captação de conteúdo</span></label>
-            <label class="chip"><input type="checkbox" data-svc value="Gestão de redes sociais"><span>Gestão de redes sociais</span></label>
+            <label class="chip"><input type="checkbox" data-svc value="Movimento Real (captação de conteúdo)"><span>Movimento Real · captação</span></label>
+            <label class="chip"><input type="checkbox" data-svc value="Movimento Social (gestão de redes sociais)"><span>Movimento Social · gestão de redes</span></label>
             <label class="chip"><input type="checkbox" data-svc value="Cobertura de eventos"><span>Cobertura de eventos</span></label>
             <label class="chip"><input type="checkbox" data-svc value="Criação de UGC"><span>Criação de UGC</span></label>
             <label class="chip"><input type="checkbox" data-svc value="Ainda não sei"><span>Ainda não sei</span></label>
